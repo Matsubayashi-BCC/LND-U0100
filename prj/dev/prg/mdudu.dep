@@ -1,0 +1,2302 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<project>
+  <fileVersion>2</fileVersion>
+  <fileChecksum>1860381734</fileChecksum>
+  <configuration>
+    <name>Debug</name>
+    <outputs>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\stdio.h</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_info.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_freeS.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\s35390a.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_trpal.r43</file>
+      <file>$PROJ_DIR$\Debug\List\cclink.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_lcd.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_rst.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_freeS.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\cclink.r43</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_3.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_sub.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_main.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_3.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\comdat.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_switch.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\comdat.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\i2c_com.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_7.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_lcd.r43</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_4.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_lcd.r43</file>
+      <file>$PROJ_DIR$\Debug\List\meter_dsp_trpal.lst</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_1.c</file>
+      <file>$PROJ_DIR$\src\common\lib_switch.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_mdu.c</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_MACROS.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_uart.c</file>
+      <file>$PROJ_DIR$\src\common\lib_swtimer.h</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_2.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_4.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_5.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_6.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com_pnl.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com.h</file>
+      <file>$PROJ_DIR$\src\common\lib_com.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_lcd.c</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.h</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_3.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_main.c</file>
+      <file>$PROJ_DIR$\src\common\lib_com.h</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font.h</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_sub.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_7.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_pulse.c</file>
+      <file>$PROJ_DIR$\src\common\lib_switch.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com_lib.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_info.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_prt.c</file>
+      <file>$PROJ_DIR$\src\disp\lib\lib_lcd.c</file>
+      <file>$PROJ_DIR$\src\disp\lib\lib_lcd.h</file>
+      <file>$PROJ_DIR$\src\fa-network\bnet\bnet.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_main.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_freeS.c</file>
+      <file>$PROJ_DIR$\src\fa-network\cclink\cclink.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_date.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_epeq.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_rst.c</file>
+      <file>$PROJ_DIR$\src\fa-network\modbus\modbus.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_alm.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_demo.c</file>
+      <file>$PROJ_DIR$\src\rtc\s35390a.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_itemS.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_measure.c</file>
+      <file>$PROJ_DIR$\src\i2c\i2c_com.c</file>
+      <file>$PROJ_DIR$\src\comdat.c</file>
+      <file>$PROJ_DIR$\src\extern.h</file>
+      <file>$PROJ_DIR$\src\main.c</file>
+      <file>$PROJ_DIR$\src\fa-network\bnet\bnet.c</file>
+      <file>$PROJ_DIR$\src\rtc\rtcctrl.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_trpal.c</file>
+      <file>$PROJ_DIR$\src\rtc\s35390a.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_lcd.c</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Product.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\main.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_3.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_1.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_main.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_measure.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\modbus.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_sub.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_prt.lst</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_2.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\rtcctrl.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\msp430.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\HAL_PMM.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_demo.r43</file>
+      <file>$PROJ_DIR$\Debug\Exe\mdudu.ulp</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_lcd.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\bnet.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\HAL_PMM.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_prt.r43</file>
+      <file>$TOOLKIT_DIR$\config\lnk430F6746.xcl</file>
+      <file>$PROJ_DIR$\Debug\List\mdudu.map</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ymath.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_lcd.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_date.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_alm.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_info.r43</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_6.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_1.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_com.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\comdat.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_info.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\xencoding_limits.h</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_1.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_mdu.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\rtcctrl.lst</file>
+      <file>$PROJ_DIR$\Debug\List\lib_switch.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_pnl.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_mdu.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_itemS.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\in_com_uart.lst</file>
+      <file>$TOOLKIT_DIR$\inc\in430.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_rst.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\i2c_com.r43</file>
+      <file>$PROJ_DIR$\Debug\List\i2c_com.lst</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_7.lst</file>
+      <file>$PROJ_DIR$\Debug\List\meter_dsp_main.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\s35390a.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\in_com_mdu.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_demo.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\in_com_lib.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\rtcctrl.r43</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_main.lst</file>
+      <file>$TOOLKIT_DIR$\config\multiplier32_loc2.xcl</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_switch.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_uart.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\mdudu.pbd</file>
+      <file>$PROJ_DIR$\Debug\List\meter_dsp_lcd.lst</file>
+      <file>$PROJ_DIR$\Debug\List\lib_lcd.lst</file>
+      <file>$PROJ_DIR$\Debug\List\in_com_pnl.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_date.r43</file>
+      <file>$PROJ_DIR$\src\typedef.h</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_epeq.lst</file>
+      <file>$PROJ_DIR$\src\struct.h</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_rst.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\bnet.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_prt.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\meter_dsp_sub.lst</file>
+      <file>$PROJ_DIR$\Debug\List\modbus.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_main.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_4.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_pnl.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_epeq.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\in_com_pulse.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_lib.r43</file>
+      <file>$PROJ_DIR$\Debug\List\main.lst</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_itemS.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_com.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_4.r43</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_freeS.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_main.r43</file>
+      <file>$PROJ_DIR$\Debug\List\Lcd_font_5.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_alm.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\meter_dsp_trpal.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Threads.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_itemS.r43</file>
+      <file>$TOOLKIT_DIR$\inc\intrinsics.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\yvals.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_5.pbi</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_lcd.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_pulse.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ystdio.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\bnet.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\string.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_2.r43</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_alm.lst</file>
+      <file>$TOOLKIT_DIR$\lib\dlib\dl430xldn.h</file>
+      <file>$PROJ_DIR$\Debug\List\s35390a.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\cclink.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\xtgmath.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_lib.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_7.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\lib_lcd.pbi</file>
+      <file>$PROJ_DIR$\Debug\Exe\mdudu.d43</file>
+      <file>$PROJ_DIR$\Debug\List\HAL_PMM.lst</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_measure.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_6.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_epeq.r43</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ysizet.h</file>
+      <file>$PROJ_DIR$\Debug\List\lib_com.lst</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ycheck.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_5.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_uart.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\msp430f6746.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\modbus.r43</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_demo.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_2.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\Lcd_font_6.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\math.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\main.r43</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Defaults.h</file>
+      <file>$TOOLKIT_DIR$\lib\dlib\dl430xldn.r43</file>
+      <file>$PROJ_DIR$\Debug\List\set_dsp_date.lst</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_dsp_measure.r43</file>
+      <file>$PROJ_DIR$\Debug\Obj\in_com_pulse.r43</file>
+    </outputs>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_1.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 108 103</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 79</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_mdu.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 123 113</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 109</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_uart.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 115 130</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 187</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_2.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 85 169</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 191</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_4.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 20 153</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 145</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_5.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 156 186</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 163</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_6.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 102 181</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 192</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_pnl.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 134 112</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 146</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\common\lib_com.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 184 152</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 104</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 132 19</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 91</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_3.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 10 78</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 13</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 121 80</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 179 88</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 93</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 87 188 116 161 37 26 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 87 188 116 161 37 26 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_sub.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 142 11</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 83</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_7.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 120 176</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 18</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_pulse.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 148 199</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 165</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\common\lib_switch.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 111 129</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 15</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_lib.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 125 149</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 175</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_info.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 1 101</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 106</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_prt.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 84 94</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 141</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\lib\lib_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 133 98</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 177</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 42 136 52 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 138 40 28 24</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42 136 52 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 138 40 28 24</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 127 155</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 12</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_freeS.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 154 8</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 2</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\cclink\cclink.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 5 9</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 173</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 34 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 53 34 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_date.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 197 135</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 99</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_epeq.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 137 182</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 147</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_rst.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 139 117</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 7</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\modbus\modbus.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 143 189</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 82</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 168 185 162 195 171 76 107 159 183 53 136 69 188 116 161 193 97 174 0 166 138 40 28 24 34 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 168 185 162 195 171 76 107 159 183 53 136 69 188 116 161 193 97 174 0 166 138 40 28 24 34 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_alm.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 170 157</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 100</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_demo.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 190 89</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 124</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_itemS.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 151 160</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 114</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_measure.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 180 198</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 81</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\i2c\i2c_com.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 119 118</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 17</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comdat.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 16 14</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 105</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 150 194</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 77</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 37 26 52</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 37 26 52</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\bnet\bnet.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 92 140</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 167</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 53 136 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 138 40 28 24 34 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 53 136 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 138 40 28 24 34 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\rtc\rtcctrl.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 110 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 86</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_trpal.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 22 4</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 158</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 45 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\rtc\s35390a.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 172 3</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 122</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 64</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 64</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 164 21</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 6</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 57 69 188 116 161 168 185 162 195 171 76 107 159 183 193 97 174 0 166 136 138 40 28 24 42 52 45</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>[ROOT_NODE]</name>
+      <outputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 178 96</file>
+        </tool>
+        <tool>
+          <name>ULP430</name>
+          <file> 90</file>
+        </tool>
+      </outputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\Debug\Exe\mdudu.d43</name>
+      <outputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 96</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 95 128 140 9 14 88 118 149 113 112 199 130 103 169 78 153 186 181 176 152 98 129 194 19 80 11 4 189 126 3 157 135 89 182 8 101 160 21 155 198 94 117 196</file>
+        </tool>
+      </inputs>
+    </file>
+  </configuration>
+  <configuration>
+    <name>Release</name>
+    <outputs>
+      <file>$PROJ_DIR$\Release\Exe\mdudu.txt</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_mdu.r43</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\stdio.h</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_pulse.r43</file>
+      <file>$PROJ_DIR$\Release\List\mdudu.map</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_rst.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\main.pbi</file>
+      <file>$PROJ_DIR$\Release\Exe\mdudu.ulp</file>
+      <file>$PROJ_DIR$\Release\Obj\bnet.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\comdat.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_6.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_sub.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_5.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_date.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_demo.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_2.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_4.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_2.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_1.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_com.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_com.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_4.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_alm.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\HAL_PMM.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\HAL_PMM.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_5.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_measure.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_switch.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_lcd.r43</file>
+      <file>$PROJ_DIR$\Release\List\meter_dsp_trpal.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_1.pbi</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_itemS.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_7.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_6.r43</file>
+      <file>$PROJ_DIR$\Release\List\cclink.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_lcd.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_3.r43</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_prt.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\s35390a.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_freeS.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\bnet.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\rtcctrl.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_mdu.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\comdat.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_info.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_pulse.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\cclink.pbi</file>
+      <file>$PROJ_DIR$\Release\List\meter_dsp_sub.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\main.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\rtcctrl.pbi</file>
+      <file>$PROJ_DIR$\Release\List\modbus.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_prt.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_rst.pbi</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_demo.lst</file>
+      <file>$PROJ_DIR$\Release\List\meter_dsp_lcd.lst</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_freeS.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_lcd.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\i2c_com.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_prt.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_rst.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\cclink.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_pnl.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_lib.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\s35390a.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_uart.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_switch.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_itemS.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_3.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\i2c_com.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_epeq.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_itemS.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_info.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_main.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_trpal.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\modbus.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\lib_lcd.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\Lcd_font_7.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_sub.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\mdudu.pbd</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_lcd.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_demo.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_freeS.r43</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_epeq.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\modbus.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_pnl.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_lib.r43</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_main.lst</file>
+      <file>$PROJ_DIR$\Release\List\meter_dsp_main.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_main.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_lcd.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_epeq.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_lcd.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_measure.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_alm.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_main.r43</file>
+      <file>$PROJ_DIR$\Release\Obj\set_dsp_date.pbi</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_main.pbi</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_measure.lst</file>
+      <file>$PROJ_DIR$\Release\List\in_com_mdu.lst</file>
+      <file>$PROJ_DIR$\Release\List\in_com_pulse.lst</file>
+      <file>$PROJ_DIR$\Release\List\s35390a.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_3.lst</file>
+      <file>$PROJ_DIR$\Release\List\in_com_uart.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_7.lst</file>
+      <file>$PROJ_DIR$\Release\List\lib_com.lst</file>
+      <file>$PROJ_DIR$\Release\List\in_com_pnl.lst</file>
+      <file>$PROJ_DIR$\Release\List\HAL_PMM.lst</file>
+      <file>$PROJ_DIR$\Release\List\comdat.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\in_com_uart.r43</file>
+      <file>$PROJ_DIR$\Release\List\i2c_com.lst</file>
+      <file>$PROJ_DIR$\Release\Obj\meter_dsp_trpal.r43</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_6.lst</file>
+      <file>$PROJ_DIR$\Release\List\rtcctrl.lst</file>
+      <file>$PROJ_DIR$\Release\List\bnet.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_1.lst</file>
+      <file>$PROJ_DIR$\Release\List\lib_switch.lst</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_alm.lst</file>
+      <file>$PROJ_DIR$\Release\List\in_com_lib.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_2.lst</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_info.lst</file>
+      <file>$PROJ_DIR$\Release\List\lib_lcd.lst</file>
+      <file>$PROJ_DIR$\Release\List\main.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_5.lst</file>
+      <file>$PROJ_DIR$\Release\List\set_dsp_date.lst</file>
+      <file>$PROJ_DIR$\Release\List\Lcd_font_4.lst</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_1.c</file>
+      <file>$PROJ_DIR$\src\common\lib_switch.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_mdu.c</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_MACROS.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_uart.c</file>
+      <file>$PROJ_DIR$\src\common\lib_swtimer.h</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_2.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_4.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_5.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_6.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com_pnl.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com.h</file>
+      <file>$PROJ_DIR$\src\common\lib_com.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_lcd.c</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.h</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_3.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_main.c</file>
+      <file>$PROJ_DIR$\src\common\lib_com.h</file>
+      <file>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font.h</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_sub.c</file>
+      <file>$PROJ_DIR$\src\disp\fonts\Lcd_font_7.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp.h</file>
+      <file>$PROJ_DIR$\src\comm\in_com_pulse.c</file>
+      <file>$PROJ_DIR$\src\common\lib_switch.c</file>
+      <file>$PROJ_DIR$\src\comm\in_com_lib.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_info.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_prt.c</file>
+      <file>$PROJ_DIR$\src\disp\lib\lib_lcd.c</file>
+      <file>$PROJ_DIR$\src\disp\lib\lib_lcd.h</file>
+      <file>$PROJ_DIR$\src\fa-network\bnet\bnet.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_main.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_freeS.c</file>
+      <file>$PROJ_DIR$\src\fa-network\cclink\cclink.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_date.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_epeq.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_rst.c</file>
+      <file>$PROJ_DIR$\src\fa-network\modbus\modbus.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_alm.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_demo.c</file>
+      <file>$PROJ_DIR$\src\rtc\s35390a.h</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_itemS.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_measure.c</file>
+      <file>$PROJ_DIR$\src\i2c\i2c_com.c</file>
+      <file>$PROJ_DIR$\src\comdat.c</file>
+      <file>$PROJ_DIR$\src\extern.h</file>
+      <file>$PROJ_DIR$\src\main.c</file>
+      <file>$PROJ_DIR$\src\fa-network\bnet\bnet.c</file>
+      <file>$PROJ_DIR$\src\rtc\rtcctrl.c</file>
+      <file>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_trpal.c</file>
+      <file>$PROJ_DIR$\src\rtc\s35390a.c</file>
+      <file>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_lcd.c</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Product.h</file>
+      <file>$TOOLKIT_DIR$\inc\msp430.h</file>
+      <file>$TOOLKIT_DIR$\config\lnk430F6746.xcl</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ymath.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\xencoding_limits.h</file>
+      <file>$TOOLKIT_DIR$\inc\in430.h</file>
+      <file>$TOOLKIT_DIR$\config\multiplier32_loc2.xcl</file>
+      <file>$PROJ_DIR$\src\typedef.h</file>
+      <file>$PROJ_DIR$\src\struct.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Threads.h</file>
+      <file>$TOOLKIT_DIR$\inc\intrinsics.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\yvals.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ystdio.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\string.h</file>
+      <file>$TOOLKIT_DIR$\lib\dlib\dl430xldn.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\xtgmath.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ysizet.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\ycheck.h</file>
+      <file>$TOOLKIT_DIR$\inc\msp430f6746.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\math.h</file>
+      <file>$TOOLKIT_DIR$\inc\dlib\c\DLib_Defaults.h</file>
+      <file>$TOOLKIT_DIR$\lib\dlib\dl430xldn.r43</file>
+    </outputs>
+    <file>
+      <name>$PROJ_DIR$\Release\Exe\mdudu.txt</name>
+      <outputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 4</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 180 184 40 60 43 23 57 85 1 84 3 108 18 15 36 21 12 33 32 19 75 27 48 28 94 11 110 83 41 63 22 13 14 90 81 71 70 35 88 92 51 59 199</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_1.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 114 18</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 30</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_mdu.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 98 1</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_uart.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 102 108</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 64</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_2.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 118 15</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 17</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_4.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 124 21</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 16</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_5.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 122 12</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 25</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_6.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 111 33</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 10</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_pnl.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 105 84</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 61</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\common\lib_com.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 104 19</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 20</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 54 28</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 89</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_3.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 101 36</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 67</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 87 94</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 96</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\cpulib\MSP430F5xx\pmm\HAL_PMM.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 106 23</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 24</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 179 196 183 188 139 128 185</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 179 196 183 188 139 128 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_sub.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 47 11</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 77</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\fonts\Lcd_font_7.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 103 32</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 76</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_pulse.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 99 3</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 45</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\common\lib_switch.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 115 27</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 65</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comm\in_com_lib.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 117 85</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 62</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 136 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_info.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 119 71</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 44</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_prt.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 37 51</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 58</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\lib\lib_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 120 75</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 56</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 144 185 154 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 186 142 130 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 144 185 154 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 186 142 130 126</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 86 88</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 72</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_freeS.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 55 81</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 39</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\cclink\cclink.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 34 60</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 46</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 136 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 155 136 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_date.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 123 13</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 95</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_epeq.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 82 90</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 69</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_rst.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 5 59</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 52</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\modbus\modbus.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 50 83</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 74</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 191 195 189 198 192 178 182 187 194 155 185 171 196 183 188 197 181 193 2 190 186 142 130 126 136 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 191 195 189 198 192 178 182 187 194 155 185 171 196 183 188 197 181 193 2 190 186 142 130 126 136 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_alm.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 116 22</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 93</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_demo.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 53 14</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 80</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_itemS.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 31 70</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 66</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_measure.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 97 92</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 26</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\i2c\i2c_com.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 109 57</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 68</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\comdat.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 107 43</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 9</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\main.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 121 48</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 6</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 139 128 154</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 139 128 154</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\fa-network\bnet\bnet.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 113 40</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 8</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 155 185 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 186 142 130 126 136 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 155 185 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 186 142 130 126 136 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\rtc\rtcctrl.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 112 41</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 49</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\meterdsp\meter_dsp_trpal.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 29 110</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 73</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 147 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\rtc\s35390a.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 100 63</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 38</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 166</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 166</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\src\disp\func\setdsp\set_dsp_lcd.c</name>
+      <outputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 79 35</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 91</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ICC430</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+        <tool>
+          <name>BICOMP</name>
+          <file> 159 171 196 183 188 191 195 189 198 192 178 182 187 194 197 181 193 2 190 185 186 142 130 126 144 154 147</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>[ROOT_NODE]</name>
+      <outputs>
+        <tool>
+          <name>XLINK</name>
+          <file> 0 4</file>
+        </tool>
+        <tool>
+          <name>ULP430</name>
+          <file> 7</file>
+        </tool>
+      </outputs>
+    </file>
+  </configuration>
+</project>
+
+
